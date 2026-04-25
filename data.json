@@ -1,0 +1,140 @@
+{
+  "routes": [
+    {
+      "id": "madrid-paris",
+      "from": "Madrid",
+      "to": "Paris",
+      "distance": 1260,
+      "options": {
+        "plane": {
+          "price": 45,
+          "duration": 2,
+          "description": "Direct flight",
+          "provider": "Iberia"
+        },
+        "train": {
+          "price": 110,
+          "duration": 6,
+          "description": "TGV High-speed train",
+          "provider": "SNCF"
+        },
+        "bus": {
+          "price": 35,
+          "duration": 14,
+          "description": "Overnight coach",
+          "provider": "FlixBus"
+        }
+      }
+    },
+    {
+      "id": "london-berlin",
+      "from": "London",
+      "to": "Berlin",
+      "distance": 930,
+      "options": {
+        "plane": {
+          "price": 55,
+          "duration": 2,
+          "description": "Direct flight",
+          "provider": "Ryanair"
+        },
+        "train": {
+          "price": 85,
+          "duration": 8,
+          "description": "Eurostar + German trains",
+          "provider": "Eurostar"
+        },
+        "bus": {
+          "price": 28,
+          "duration": 16,
+          "description": "Coach with connection",
+          "provider": "FlixBus"
+        }
+      }
+    },
+    {
+      "id": "barcelona-amsterdam",
+      "from": "Barcelona",
+      "to": "Amsterdam",
+      "distance": 1530,
+      "options": {
+        "plane": {
+          "price": 60,
+          "duration": 2.5,
+          "description": "Direct flight",
+          "provider": "Vueling"
+        },
+        "train": {
+          "price": 95,
+          "duration": 7,
+          "description": "Multiple connections",
+          "provider": "Renfe"
+        },
+        "bus": {
+          "price": 32,
+          "duration": 15,
+          "description": "Direct coach",
+          "provider": "FlixBus"
+        }
+      }
+    },
+    {
+      "id": "rome-budapest",
+      "from": "Rome",
+      "to": "Budapest",
+      "distance": 1250,
+      "options": {
+        "plane": {
+          "price": 70,
+          "duration": 2,
+          "description": "Direct flight",
+          "provider": "Alitalia"
+        },
+        "train": {
+          "price": 120,
+          "duration": 11,
+          "description": "Multiple connections",
+          "provider": "Trenitalia"
+        },
+        "bus": {
+          "price": 40,
+          "duration": 18,
+          "description": "Overnight coach",
+          "provider": "FlixBus"
+        }
+      }
+    },
+    {
+      "id": "paris-vienna",
+      "from": "Paris",
+      "to": "Vienna",
+      "distance": 1700,
+      "options": {
+        "plane": {
+          "price": 80,
+          "duration": 2.5,
+          "description": "Direct flight",
+          "provider": "Air France"
+        },
+        "train": {
+          "price": 105,
+          "duration": 9,
+          "description": "TGV + Austrian trains",
+          "provider": "SNCF"
+        },
+        "bus": {
+          "price": 38,
+          "duration": 19,
+          "description": "Overnight coach",
+          "provider": "FlixBus"
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "currency": "EUR",
+    "lastUpdated": "2026-04-25",
+    "version": "1.0",
+    "note": "Prices are simulated for demonstration purposes"
+  }
+}

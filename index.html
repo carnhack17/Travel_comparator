@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Price Comparator - Find Your Best Route</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="title">✈️ Travel Price Comparator</h1>
+            <p class="subtitle">Find the best way to travel in seconds</p>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-section">
+            <div class="input-group">
+                <input
+                    type="text"
+                    id="fromCity"
+                    placeholder="From (e.g., Madrid)"
+                    class="input-field"
+                >
+                <span class="arrow">→</span>
+                <input
+                    type="text"
+                    id="toCity"
+                    placeholder="To (e.g., Paris)"
+                    class="input-field"
+                >
+            </div>
+            <button class="btn-primary" id="compareBtn">Compare</button>
+        </section>
+
+        <!-- Results Section -->
+        <section class="results-section hidden" id="resultsSection">
+            <div class="route-header">
+                <h2 id="routeTitle"></h2>
+            </div>
+
+            <div class="comparison-grid">
+                <!-- Plane -->
+                <div class="option-card" id="planeCard">
+                    <div class="icon">✈️</div>
+                    <h3>Plane</h3>
+                    <div class="price"><span id="planePrice"></span></div>
+                    <div class="duration"><span id="planeDuration"></span></div>
+                    <div class="badge" id="planeBadge"></div>
+                </div>
+
+                <!-- Train -->
+                <div class="option-card" id="trainCard">
+                    <div class="icon">🚆</div>
+                    <h3>Train</h3>
+                    <div class="price"><span id="trainPrice"></span></div>
+                    <div class="duration"><span id="trainDuration"></span></div>
+                    <div class="badge" id="trainBadge"></div>
+                </div>
+
+                <!-- Bus -->
+                <div class="option-card" id="busCard">
+                    <div class="icon">🚌</div>
+                    <h3>Bus</h3>
+                    <div class="price"><span id="busPrice"></span></div>
+                    <div class="duration"><span id="busDuration"></span></div>
+                    <div class="badge" id="busBadge"></div>
+                </div>
+            </div>
+
+            <!-- Best Choice Highlight -->
+            <div class="best-choice-box" id="bestChoiceBox">
+                <div class="best-choice-content">
+                    <h3>🔥 Best Choice</h3>
+                    <p id="bestChoiceText"></p>
+                    <p id="bestChoiceReason" class="reason"></p>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button class="btn-secondary" id="shareBtn">📤 Share</button>
+                <button class="btn-secondary" id="generateImageBtn">🖼️ Generate Image</button>
+                <button class="btn-secondary" id="newSearchBtn">🔄 New Search</button>
+            </div>
+        </section>
+
+        <!-- Empty State -->
+        <section class="empty-state" id="emptyState">
+            <div class="empty-content">
+                <div class="empty-icon">🌍</div>
+                <h3>Where to?</h3>
+                <p>Enter a route to see the best travel option</p>
+            </div>
+        </section>
+
+        <!-- Disclaimer -->
+        <footer class="footer">
+            <p>💡 Prices are simulated for demonstration purposes.</p>
+        </footer>
+    </div>
+
+    <!-- Hidden canvas for image generation -->
+    <canvas id="shareCanvas" style="display: none;"></canvas>
+
+    <script src="app.js"></script>
+</body>
+</html>
